@@ -5,7 +5,7 @@ const server = http.createServer((req, res) => {
     "Content-Type": "text/html"
   });
 
-  res.end("<h1>My DevOps Project -  Kunal sir aapke aadesh anusaar</h1>");
+  res.end("<h1>My DevOps Project -  Kunal sir As per your instructions</h1>");
 });
 
 server.listen(3000, "0.0.0.0", () => {
